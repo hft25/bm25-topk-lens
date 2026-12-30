@@ -1,0 +1,33 @@
+{
+  "synthetic": {
+    "n": 200000,
+    "distinct_scores": 512,
+    "k": 10,
+    "trials": 20,
+    "boundary_tie_group": 111,
+    "slots_from_tie_group": 10,
+    "canonical_topk_ms": 33.559,
+    "full_sort_reference_ms": 182.012,
+    "speedup_vs_full_sort": 5.42
+  },
+  "sample_index": {
+    "num_docs": 3000,
+    "queries": 200,
+    "k": 10,
+    "select_all_queries_ms": 77.374,
+    "select_per_query_us": 386.87,
+    "full_sort_all_queries_ms": 138.141,
+    "speedup_vs_full_sort": 1.79,
+    "tie_summary": {
+      "queries": 200,
+      "kth_tied_queries": 197,
+      "boundary_tie_queries": 175,
+      "boundary_tie_rate": 0.875,
+      "mean_tie_group_all": 12.95,
+      "max_tie_group": 82,
+      "mean_tie_group_tied": 13.76,
+      "mean_slots_from_tie_group_tied": 5.102857142857143,
+      "zero_fill_queries": 0
+    }
+  }
+}

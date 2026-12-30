@@ -1,0 +1,144 @@
+{
+  "generated_by": "scripts/oracle_upstream.py",
+  "seed": 20261231,
+  "corpus": {
+    "num_docs": 3000,
+    "doc_len": 24,
+    "vocab_draw": 2000,
+    "index_nnz": 64314
+  },
+  "queries": {
+    "count": 200,
+    "terms_per_query": 3,
+    "k": 10
+  },
+  "method": "lucene",
+  "scoring": {
+    "queries_bit_identical_full_vector": 200,
+    "queries_total": 200
+  },
+  "agreement": {
+    "numpy_backend_vs_canonical": 26,
+    "numba_backend_vs_canonical": 77,
+    "numpy_vs_numba": 28,
+    "topklens_vs_canonical": 200,
+    "total_queries": 200
+  },
+  "scores": {
+    "numpy_output_scores_equal_canonical_scores": 200,
+    "total_queries": 200
+  },
+  "tie_stats": {
+    "queries": 200,
+    "kth_tied_queries": 197,
+    "boundary_tie_queries": 175,
+    "boundary_tie_rate": 0.875,
+    "mean_tie_group_all": 12.95,
+    "max_tie_group": 82,
+    "mean_tie_group_tied": 13.76,
+    "mean_slots_from_tie_group_tied": 5.102857142857143,
+    "zero_fill_queries": 0,
+    "cut_boundary_queries": 175
+  },
+  "timing_seconds_200_queries": {
+    "upstream_numpy_backend": 0.0253,
+    "upstream_numba_backend": 0.0129,
+    "topklens_stdlib_score_plus_select": 0.0927
+  },
+  "canonical_first_query": {
+    "query": [
+      "w1760",
+      "w1288",
+      "w1633"
+    ],
+    "doc_ids": [
+      1,
+      140,
+      1416,
+      1480,
+      2586,
+      2956,
+      453,
+      480,
+      1107,
+      1115
+    ],
+    "scores": [
+      2.4539594650268555,
+      2.4539594650268555,
+      2.4539594650268555,
+      2.4539594650268555,
+      2.4539594650268555,
+      2.4539594650268555,
+      2.346653938293457,
+      2.346653938293457,
+      2.346653938293457,
+      2.346653938293457
+    ]
+  },
+  "example_query0": {
+    "query": [
+      "w1760",
+      "w1288",
+      "w1633"
+    ],
+    "numpy_ids": [
+      2956,
+      2586,
+      1480,
+      1416,
+      140,
+      1,
+      2536,
+      1957,
+      1486,
+      1482
+    ],
+    "numba_ids": [
+      1,
+      1480,
+      140,
+      2586,
+      2956,
+      1416,
+      1107,
+      1486,
+      1482,
+      1115
+    ],
+    "canonical_ids": [
+      1,
+      140,
+      1416,
+      1480,
+      2586,
+      2956,
+      453,
+      480,
+      1107,
+      1115
+    ],
+    "topklens_ids": [
+      1,
+      140,
+      1416,
+      1480,
+      2586,
+      2956,
+      453,
+      480,
+      1107,
+      1115
+    ],
+    "audit": {
+      "k": 10,
+      "threshold": 2.346653938293457,
+      "strict_above": 6,
+      "tie_group_size": 8,
+      "slots_from_tie_group": 4,
+      "kth_score_tied": true,
+      "boundary_tie": true,
+      "zero_slots": 0
+    }
+  }
+}
